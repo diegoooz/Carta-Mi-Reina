@@ -13,12 +13,12 @@ const LETTER_CONFIG = {
     "Ademas de todo eso pues esto es una carta de amor para la mujer mas enojona y mal geniada que existe, la mujer que no se porque aun no ha recibido un premio por ser la que mas se puso brava en una semana o la que mas tiene marchando al marido, creo que nos van a salir canas porque yo tambien estoy esperando el premio al domador de fieras del año… nadie se imagina yo como soy de feliz con mi niña jeticas."
   ],
   pageTwo: [
-    "Hay momentos que parecen sencillos mientras suceden, pero después uno entiende que eran especiales. Contigo he aprendido que la magia no siempre necesita grandes planes: a veces basta una mirada, una charla larga o compartir el silencio.",
-    "Quiero seguir coleccionando instantes contigo, descubrir lugares, inventar historias y tener muchas fotografías que algún día nos hagan decir: «¿te acuerdas de ese día?».",
-    "Y si el camino nos regala días difíciles, también quiero estar ahí: elegirte con paciencia, escucharte y recordarte que no tienes que ser perfecta para ser maravillosa."
+    "Hago esto porque, por encima de cualquier cosa, soy consciente de la persona que tengo a mi lado. Como te he dicho tantas veces, eres la persona más especial de mi vida, cuya compañía disfruto como la de nadie más y con quien me encanta compartir hasta la última de mis energías.",
+    "Eres la mujer que me inspira a ser mejor, que me impulsa a crecer a su manera y que, incluso entre regaños, siempre encuentra la forma de demostrarme su amor. Me niego a imaginar una vida en la que no pueda compartir mi felicidad contigo, porque eres tú con quien me veo en mi pasado, mi presente y todo lo que todavía nos espera.",
+    "No te imaginas cuántas veces he escuchado decir que hacemos una gran pareja o que es increíble que hayamos durado tanto. Y la verdad es que entiendo por qué: porque, a pesar de nuestras diferencias, encuentro en ti razones para seguir avanzando, para construir y para elegirnos una vez más."
   ],
-  secret: "Si pudieras verte a través de mis ojos, entenderías por qué incluso los días más normales se vuelven extraordinarios cuando estás en ellos. Hay cosas que no necesitan explicación, simplemente se sienten... y tú eres una de ellas.",
-  finalMessage: "De todas las casualidades que pudieron cruzarse en mi camino, la vida tuvo una forma preciosa de acercarme a ti. No sé cuántas páginas nos esperan ni qué aventuras vendrán, pero sí sé algo: quiero que en muchas de ellas aparezcas tú. Gracias por existir de esa manera tan bonita, por ser tú y por hacer que mi mundo tenga un lugar al que siempre quiera volver. Si alguna vez dudas de lo especial que eres, vuelve a estas palabras: hay un corazón que te mira con admiración, te piensa con ternura y te quiere más de lo que cabe en una carta.",
+  secret: "Quiero pedirte que guardemos lo que pasó en un lugar donde nadie más pueda alcanzarlo, nisiquiera nosotros mismos, hemos podido olvidar problemas que hemos tenido con este método y creo que hoy más que nunca lo necesitamos poner en práctica.",
+  finalMessage: "Sé que fui un grosero y créeme que soy plenamente consciente de ello. Más que tu yo mismo lo note porque solo to se el proceso que me ha costado dejar atrás esa actitud de muchas veces terminar dejándome llevar por el orgullo y respondiendo con la misma rabia con la que tú reaccionas, en lugar de tener la paciencia y el amor que nuestra relación merece. Sé que no es fácil olvidar lo que pasó, pero quizás pueda ser un poquito más sencillo si me permites proponerte algo. Sabes que siempre busco la manera de arreglar las cosas cuando algo no sale como esperábamos. Quiero devolverte lo que gastaste ese día y que volvamos a vivir ese momento, que lo repitamos desde cero. Créeme cuando te digo que se nos metió el demonio de la Navidad y terminó arruinándonos algo que debía ser bonito. Pero no quiero que ese recuerdo sea el que nos quede. Quiero que tengamos la oportunidad de crear uno mucho más lindo.",
   backMessage: "Con todo mi amor, hoy, mañana y en cada una de las historias que todavía nos faltan por escribir.",
   signature: "Tuyo, con amor",
   movieUrl: "https://example.com", // Reemplaza por el enlace real.
@@ -26,7 +26,7 @@ const LETTER_CONFIG = {
   musicVolume: 0.32,
   photosPageOne: [
     { src: "assets/imagen1.jpg", caption: "Uy yios mio yo no puedo\ncon esas jetas", date: "" },
-    { src: "assets/imagen2.jpg", caption: "Y sabe que me enamore\nhasta de tus enojos.", date: "" }
+    { src: "assets/imagen2.jpg", caption: "Y sabes que me enamore\nhasta de tus enojos.", date: "" }
   ],
   photosPageTwo: [
     { src: "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85", caption: "Una fotografía, mil recuerdos.", date: "" },
