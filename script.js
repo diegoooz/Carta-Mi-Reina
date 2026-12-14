@@ -13,7 +13,7 @@ const LETTER_CONFIG = {
     "Ademas de todo eso pues esto es una carta de amor para la mujer mas enojona y mal geniada que existe, la mujer que no se porque aun no ha recibido un premio por ser la que mas se puso brava en una semana o la que mas tiene marchando al marido, creo que nos van a salir canas porque yo tambien estoy esperando el premio al domador de fieras del año… nadie se imagina yo como soy de feliz con mi niña jeticas."
   ],
   pageTwo: [
-    "Hago esto porque, por encima de cualquier cosa, soy consciente de la persona que tengo a mi lado. Como te he dicho tantas veces, eres la persona más especial de mi vida, cuya compañía disfruto como la de nadie más y con quien me encanta compartir hasta la última de mis energías.",
+    "Por encima de cualquier cosa, soy consciente de la persona que tengo a mi lado. Como te he dicho tantas veces, eres la persona más especial de mi vida, cuya compañía disfruto como la de nadie más y con quien me encanta compartir hasta la última de mis energías.",
     "Eres la mujer que me inspira a ser mejor, que me impulsa a crecer a su manera y que, incluso entre regaños, siempre encuentra la forma de demostrarme su amor. Me niego a imaginar una vida en la que no pueda compartir mi felicidad contigo, porque eres tú con quien me veo en mi pasado, mi presente y todo lo que todavía nos espera.",
     "No te imaginas cuántas veces he escuchado decir que hacemos una gran pareja o que es increíble que hayamos durado tanto. Y la verdad es que entiendo por qué: porque, a pesar de nuestras diferencias, encuentro en ti razones para seguir avanzando, para construir y para elegirnos una vez más."
   ],
