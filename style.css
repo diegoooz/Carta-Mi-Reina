@@ -95,13 +95,196 @@ button { font: inherit; }
 .memory-grid { display:grid; gap:18px; margin:22px 0 10px; align-items:start; }
 .first-memories { grid-template-columns:1fr 1fr; }
 .second-memories { grid-template-columns:1.08fr .92fr; }
-.memory { position:relative; width:100%; padding:7px 7px 26px; background:#fffdf6; box-shadow:0 5px 12px rgba(65,44,26,.2); transform:rotate(var(--tilt,-2deg)); }
-.memory:nth-child(2n) { --tilt:2.2deg; margin-top:17px; }
-.second-memories .memory:first-child { --tilt:2deg; margin-top:10px; }
-.second-memories .memory:nth-child(2) { --tilt:-2.5deg; margin-top:0; }
-.memory img { display:block; width:100%; height:auto; max-height:210px; aspect-ratio:4/3; object-fit:cover; background:#e3d8c6; }
-.memory-caption { position:absolute; bottom:5px; left:7px; right:7px; text-align:center; font:16px var(--script); color:#6b5848; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; white-space: pre-line; }
-.memory-date { display:block; font:10px var(--serif); letter-spacing:.08em; color:#9a856e; margin-top:1px; }
+
+/* ==========================================================
+   FOTOGRAFÍAS INTERACTIVAS: TARJETAS CON GIRO 3D
+   ========================================================== */
+
+.memory {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: rotate(var(--tilt, -2deg));
+  perspective: 1000px;
+}
+
+.memory:nth-child(2n) {
+  --tilt: 2.2deg;
+  margin-top: 17px;
+}
+
+.second-memories .memory:first-child {
+  --tilt: 2deg;
+  margin-top: 10px;
+}
+
+.second-memories .memory:nth-child(2) {
+  --tilt: -2.5deg;
+  margin-top: 0;
+}
+
+/* Elemento que gira */
+
+.memory-flipper {
+  position: relative;
+  display: grid;
+  grid-template-areas: "card";
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform .85s cubic-bezier(.2,.7,.15,1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Las dos caras */
+
+.memory-face {
+  grid-area: card;
+  width: 100%;
+  min-width: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+/* Frente: fotografía */
+
+.memory-front {
+  position: relative;
+  padding: 7px 7px 26px;
+  background: #fffdf6;
+  box-shadow: 0 5px 12px rgba(65,44,26,.2);
+}
+
+.memory-front img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 210px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e3d8c6;
+}
+
+/* Reverso: mensaje */
+
+.memory-back {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 13px;
+  text-align: center;
+  color: #634b39;
+  background:
+    radial-gradient(ellipse at 20% 15%, rgba(255,255,255,.5), transparent 55%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(100,74,43,.025) 0,
+      rgba(100,74,43,.025) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    linear-gradient(135deg, #f8efdD, #e8d5b4);
+  border: 1px solid rgba(139,102,63,.2);
+  box-shadow: 0 5px 12px rgba(65,44,26,.2);
+  transform: rotateY(180deg);
+}
+
+.memory-back::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(139,102,63,.25);
+  pointer-events: none;
+}
+
+.memory-back-ornament {
+  color: #a17d53;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.memory-caption {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin: 0;
+  font: clamp(16px, 3.4vw, 21px)/1.4 var(--script);
+  color: #6b5140;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+.memory-date {
+  display: block;
+  margin-top: 12px;
+  font: 11px var(--serif);
+  letter-spacing: .08em;
+  color: #9a856e;
+}
+
+.memory-back-hint {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  font: 12px var(--serif);
+  font-style: italic;
+  color: #a38b70;
+}
+
+/* Activación del giro */
+
+.memory.is-flipped .memory-flipper {
+  transform: rotateY(180deg);
+}
+
+.memory-flipper:focus-visible {
+  outline: 2px solid #a94d5b;
+  outline-offset: 4px;
+}
+
+/* Adaptación para móviles */
+
+@media (max-width: 480px) {
+  .memory-front {
+    padding: 5px 5px 24px;
+  }
+
+  .memory-front img {
+    max-height: 150px;
+  }
+
+  .memory-back {
+    padding: 14px 10px;
+  }
+
+  .memory-caption {
+    font-size: 15px;
+  }
+
+  .memory-back-ornament {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  .memory-date {
+    font-size: 10px;
+    margin-top: 8px;
+  }
+
+  .memory-back-hint {
+    font-size: 10px;
+    bottom: 8px;
+  }
+}
 .page-footer { display:flex; justify-content:space-between; align-items:center; margin:16px 0 8px; color:#a48761; }
 .page-number { font:italic 14px var(--serif); }
 .flourish { font-size:23px; }
