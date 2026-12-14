@@ -22,7 +22,7 @@ const LETTER_CONFIG = {
   backMessage: "Con todo mi amor, hoy, mañana y en cada una de las historias que todavía nos faltan por escribir.",
   signature: "Con amor, Dieguito",
   movieUrl: "https://example.com", // Reemplaza por el enlace real.
-  musicUrl: "assets/romantic-piano.mp3", // Añade tu MP3 a la carpeta assets.
+  musicUrl: "assets/cancionamor.mp3", // Añade tu MP3 a la carpeta assets.
   musicVolume: 0.32,
   photosPageOne: [
     { src: "assets/imagen1.jpg", caption: "Uy yios mio yo no puedo\ncon esas jetas", date: "" },
