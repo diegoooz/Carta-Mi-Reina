@@ -100,7 +100,7 @@ button { font: inherit; }
 .second-memories .memory:first-child { --tilt:2deg; margin-top:10px; }
 .second-memories .memory:nth-child(2) { --tilt:-2.5deg; margin-top:0; }
 .memory img { display:block; width:100%; height:auto; max-height:210px; aspect-ratio:4/3; object-fit:cover; background:#e3d8c6; }
-.memory-caption { position:absolute; bottom:5px; left:7px; right:7px; text-align:center; font:16px var(--script); color:#6b5848; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.memory-caption { position:absolute; bottom:5px; left:7px; right:7px; text-align:center; font:16px var(--script); color:#6b5848; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; white-space: pre-line; }
 .memory-date { display:block; font:10px var(--serif); letter-spacing:.08em; color:#9a856e; margin-top:1px; }
 .page-footer { display:flex; justify-content:space-between; align-items:center; margin:16px 0 8px; color:#a48761; }
 .page-number { font:italic 14px var(--serif); }
