@@ -25,7 +25,7 @@ const LETTER_CONFIG = {
   musicUrl: "assets/romantic-piano.mp3", // Añade tu MP3 a la carpeta assets.
   musicVolume: 0.32,
   photosPageOne: [
-    { src: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85", caption: "Uno de mis momentos favoritos.", date: "" },
+    { src: "assets/imagen1.jpg", caption: "Uno de mis momentos favoritos.", date: "" },
     { src: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85", caption: "De esos días que quisiera repetir.", date: "" }
   ],
   photosPageTwo: [
