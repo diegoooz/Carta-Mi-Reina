@@ -8,9 +8,9 @@ const LETTER_CONFIG = {
   recipient: "mi reina linda",
   greeting: "Para mi reina linda, mi más bonita casualidad...",
   pageOne: [
-    "No sé en qué momento te convertiste en una de mis partes favoritas de cada día. Tal vez fue en una conversación cualquiera, en una risa que se quedó conmigo o en esa forma tan tuya de hacer que todo se sienta un poquito más bonito.",
-    "Me encanta la persona que eres: tu manera de mirar el mundo, tus ocurrencias, tu ternura y hasta esos pequeños detalles que quizá tú no notas, pero que yo guardo con muchísimo cariño.",
-    "Si esta carta pudiera abrazarte, lo haría despacito. Por ahora te dejo estas palabras y algunos recuerdos, para que sepas que hay alguien que sonríe con solo pensar en ti."
+    "Tengo que dirigirme a ti porque se que he cometido un error, hice algo que tanto para ti como para mi fue terrible y no quiero que eso marque el final de esta linda historia.",
+    "Quiero ser directo y me disculpo por haber arruinado ese lindo momento que habías preparado para mi, créeme que estoy arrepentido y no hay nada que quisiera mas aparte de volver en el tiempo y evitar que todo esto pasara, y solo vivir una linda noche con la mujer mas hermosa que he visto. Se que fui un grosero al quitarte el celular en un intento desesperado de que te pusieras bien y esto no es para ver quien tiene la culpa solo es para disculparme porque enserio lo siento mucho.",
+    "Ademas de todo eso pues esto es una carta de amor para la mujer mas enojona y mal geniada que existe, la mujer que no se porque aun no ha recibido un premio por ser la que mas se puso brava en una semana o la que mas tiene marchando al marido, creo que nos vamos a quedar esperando porque yo tambien estoy esperando el premio al domador de fieras del año… Es que nadie se imagina yo como soy de feliz con mi niña jeticas."
   ],
   pageTwo: [
     "Hay momentos que parecen sencillos mientras suceden, pero después uno entiende que eran especiales. Contigo he aprendido que la magia no siempre necesita grandes planes: a veces basta una mirada, una charla larga o compartir el silencio.",
