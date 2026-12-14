@@ -29,7 +29,7 @@ const LETTER_CONFIG = {
     { src: "assets/imagen2.jpg", caption: "Y sabes que me enamore\nhasta de tus enojos.", date: "" }
   ],
   photosPageTwo: [
-    { src: "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85", caption: "Una fotografía, mil recuerdos.", date: "" },
+    { src: "assets/imagen3-2.gif", caption: "Una fotografía, mil recuerdos.", date: "" },
     { src: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85", caption: "Mi lugar favorito siempre será donde estés tú.", date: "" }
   ]
 };
