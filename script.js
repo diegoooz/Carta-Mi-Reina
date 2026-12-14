@@ -25,8 +25,8 @@ const LETTER_CONFIG = {
   musicUrl: "assets/romantic-piano.mp3", // Añade tu MP3 a la carpeta assets.
   musicVolume: 0.32,
   photosPageOne: [
-    { src: "assets/imagen1.jpg", caption: "Uy yios mio yo no puedo con esas jetas", date: "" },
-    { src: "assets/imagen2.jpg", caption: "Y sabe que me enamore hasta de tus enojos.", date: "" }
+    { src: "assets/imagen1.jpg", caption: "Uy yios mio yo no puedo/ncon esas jetas", date: "" },
+    { src: "assets/imagen2.jpg", caption: "Y sabe que me enamore/nhasta de tus enojos.", date: "" }
   ],
   photosPageTwo: [
     { src: "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85", caption: "Una fotografía, mil recuerdos.", date: "" },
