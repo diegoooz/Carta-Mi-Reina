@@ -82,24 +82,89 @@ function renderParagraphs(selector, paragraphs) {
 function renderPhotos(selector, photos) {
   const container = $(selector);
   container.replaceChildren();
-  photos.forEach((photo) => {
+
+  photos.forEach((photo, index) => {
     const frame = document.createElement("figure");
     frame.className = "memory";
+
+    // Botón que permite girar cada fotografía.
+    const flipper = document.createElement("button");
+    flipper.className = "memory-flipper";
+    flipper.type = "button";
+    flipper.setAttribute("aria-pressed", "false");
+
+    // ------------------------------
+    // FRENTE: FOTOGRAFÍA
+    // ------------------------------
+
+    const front = document.createElement("span");
+    front.className = "memory-face memory-front";
+
     const image = document.createElement("img");
     image.src = photo.src;
     image.alt = photo.alt || photo.caption || "Recuerdo";
     image.loading = "lazy";
     image.decoding = "async";
-    const caption = document.createElement("figcaption");
+
+    front.appendChild(image);
+
+    // ------------------------------
+    // REVERSO: MENSAJE
+    // ------------------------------
+
+    const back = document.createElement("span");
+    back.className = "memory-face memory-back";
+
+    const ornament = document.createElement("span");
+    ornament.className = "memory-back-ornament";
+    ornament.textContent = "❧";
+
+    const caption = document.createElement("span");
     caption.className = "memory-caption";
     caption.textContent = photo.caption || "";
+
+    back.append(ornament, caption);
+
     if (photo.date) {
       const date = document.createElement("span");
       date.className = "memory-date";
       date.textContent = photo.date;
-      caption.appendChild(date);
+      back.appendChild(date);
     }
-    frame.append(image, caption);
+
+    const hint = document.createElement("span");
+    hint.className = "memory-back-hint";
+    hint.textContent = "Toca para volver a la foto";
+
+    back.appendChild(hint);
+
+    // ------------------------------
+    // INTERACCIÓN
+    // ------------------------------
+
+    const photoName = photo.alt || photo.caption || `recuerdo ${index + 1}`;
+
+    flipper.setAttribute(
+      "aria-label",
+      `Voltear ${photoName}`
+    );
+
+    flipper.append(front, back);
+    frame.appendChild(flipper);
+
+    flipper.addEventListener("click", () => {
+      const flipped = frame.classList.toggle("is-flipped");
+
+      flipper.setAttribute("aria-pressed", String(flipped));
+
+      flipper.setAttribute(
+        "aria-label",
+        flipped
+          ? `Mostrar fotografía de ${photoName}`
+          : `Voltear ${photoName}`
+      );
+    });
+
     container.appendChild(frame);
   });
 }
