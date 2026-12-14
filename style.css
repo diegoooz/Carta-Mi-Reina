@@ -302,8 +302,19 @@ button { font: inherit; }
   transition:max-height .55s ease,opacity .4s ease,transform .55s ease,padding .4s ease;
   padding-top:0; padding-bottom:0;
 }
-.hidden-note.open { max-height:400px; opacity:1; transform:translateY(0) scaleY(1); padding-top:20px; padding-bottom:15px; }
-.hidden-note p { margin:0; font:clamp(18px,3.8vw,23px)/1.4 var(--script); }
+.hidden-note.open {
+  max-height: 2000px;
+  opacity: 1;
+  transform: translateY(0) scaleY(1);
+  padding-top: 20px;
+  padding-bottom: 15px;
+}
+
+.hidden-note p {
+  margin: 0;
+  font: clamp(18px, 3.8vw, 23px)/1.4 var(--script);
+  overflow-wrap: break-word;
+}
 .note-close { position:absolute; top:5px; right:9px; border:0; background:none; color:#8b6a4e; font-size:22px; cursor:pointer; }
 .note-mark { display:block; text-align:right; margin-top:8px; font:17px var(--script); color:#94785a; }
 .second-actions { justify-content:center; }
