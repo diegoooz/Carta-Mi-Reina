@@ -26,7 +26,7 @@ const LETTER_CONFIG = {
   musicVolume: 0.32,
   photosPageOne: [
     { src: "assets/imagen1.jpg", caption: "Uy yios mio yo no puedo con esas jetas", date: "" },
-    { src: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85", caption: "De esos días que quisiera repetir.", date: "" }
+    { src: "assets/imagen2.jpg", caption: "Y sabe que me enamore hasta de tus enojos.", date: "" }
   ],
   photosPageTwo: [
     { src: "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85", caption: "Una fotografía, mil recuerdos.", date: "" },
