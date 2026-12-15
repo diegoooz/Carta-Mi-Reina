@@ -31,7 +31,8 @@ const LETTER_CONFIG = {
   photosPageTwo: [
     { src: "assets/imagen6.gif", caption: "Hasta el final desde el dia 1", date: "" },
     { src: "assets/imagen4.jpg", caption: "Nuestra conexion es unica entre miles.", date: "" }
-  ]
+    { src: "assets/imagen3.jpg", caption: "Somos felices como loquitos y raritos", date: "" }
+]
 };
 
 /* ==========================================================
