@@ -420,3 +420,8 @@ button { font: inherit; }
   color: #94785a;
   opacity: .85;
 }
+/* Tercera fotografía debajo de la derecha */
+.second-memories .memory:nth-child(3) {
+  grid-column: 2;
+  margin-top: -110px;
+}
