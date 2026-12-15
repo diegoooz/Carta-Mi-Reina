@@ -92,7 +92,13 @@ button { font: inherit; }
 .prose p { margin:0 0 12px; }
 .type-cursor::after { content:""; display:inline-block; width:1px; height:1em; margin-left:3px; vertical-align:-.12em; background:#8d654c; animation:blink .8s steps(2,start) infinite; }
 @keyframes blink { to { visibility:hidden; } }
-.memory-grid { display:grid; gap:18px; margin:22px 0 10px; align-items:start; }
+.memory-grid {
+  display: grid;
+  gap: 18px;
+  margin: 22px 0 10px;
+  align-items: start;
+  justify-items: center;
+}
 .first-memories { grid-template-columns:1fr 1fr; }
 .second-memories { grid-template-columns:1.08fr .92fr; }
 
@@ -406,3 +412,11 @@ button { font: inherit; }
 /* El botón final queda fuera del recuadro de dedicatoria, debajo de él. */
 .final-save-action { display:none; justify-content:center; margin:14px 0 8px; }
 .final-note.open + .final-save-action { display:flex; }
+.photo-hint {
+  margin: 12px 0 18px;
+  text-align: center;
+  font-family: var(--script);
+  font-size: 19px;
+  color: #94785a;
+  opacity: .85;
+}
