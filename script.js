@@ -29,9 +29,21 @@ const LETTER_CONFIG = {
     { src: "assets/imagen2.jpg", caption: "Y sabes que me enamore\nhasta de tus enojos.", date: "" }
   ],
   photosPageTwo: [
-    { src: "assets/imagen6.gif", caption: "Hasta el final desde el dia 1", date: "" },
-    { src: "assets/imagen4.jpg", caption: "Nuestra conexion es unica entre miles.", date: "" }
-    { src: "assets/imagen3.jpg", caption: "Somos felices como loquitos y raritos", date: "" }
+  {
+    src: "assets/imagen6.gif",
+    caption: "Hasta el final desde el dia 1",
+    date: ""
+  },
+  {
+    src: "assets/imagen4.jpg",
+    caption: "Nuestra conexion es unica entre miles.",
+    date: ""
+  },
+  {
+    src: "assets/imagen3.jpg",
+    caption: "Somos felices como loquitos y raritos",
+    date: ""
+  }
 ]
 };
 
