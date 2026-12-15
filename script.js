@@ -21,7 +21,7 @@ const LETTER_CONFIG = {
   finalMessage: "Sé que fui un grosero y créeme que soy plenamente consciente de ello. Más que tu yo mismo lo note porque solo yo se el proceso que me ha costado dejar atrás esa actitud de muchas veces terminar dejándome llevar por el orgullo y respondiendo con la misma rabia con la que tú reaccionas, en lugar de tener la paciencia y el amor que nuestra relación merece. Sé que no es fácil olvidar lo que pasó, pero quizás pueda ser un poquito más sencillo si me permites proponerte algo. Sabes que siempre busco la manera de arreglar las cosas cuando algo no sale como esperábamos. Quiero devolverte lo que gastaste ese día y que volvamos a vivir ese momento, que lo repitamos desde cero. Créeme cuando te digo que se nos metió el demonio de la Navidad y terminó arruinándonos algo que debía ser bonito. Pero no quiero que ese recuerdo sea el que nos quede. Quiero que tengamos la oportunidad de crear uno mucho más lindo.",
   backMessage: "Con todo mi amor, hoy, mañana y en cada una de las historias que todavía nos faltan por escribir.",
   signature: "Con amor, Dieguito",
-  movieUrl: "https://example.com", // Reemplaza por el enlace real.
+  movieUrl: "https://drive.google.com/file/d/1vCeJJP77K2pIMOTtNBQvPHU63m2eCfUE/view?usp=sharing", // Reemplaza por el enlace real.
   musicUrl: "assets/cancionamor.mp3", // Añade tu MP3 a la carpeta assets.
   musicVolume: 0.32,
   photosPageOne: [
